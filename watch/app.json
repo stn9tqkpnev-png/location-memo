@@ -1,0 +1,59 @@
+{
+  "configVersion": "v2",
+  "app": {
+    "appId": 8227400,
+    "appName": "Location Save",
+    "appType": "app",
+    "version": {
+      "code": 27,
+      "name": "1.2.6"
+    },
+    "icon": "icon.png",
+    "vender": "zepp",
+    "description": "Save current location"
+  },
+  "permissions": [
+    "device:os.geolocation"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "2.0",
+      "target": "2.0",
+      "minVersion": "2.0.0"
+    }
+  },
+  "targets": {
+    "454x454-amazfit-t-rex-2": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index"
+          ]
+        },
+        "app-side": {
+          "path": "app-side/index"
+        },
+        "setting": {
+          "path": "setting/index"
+        }
+      },
+      "platforms": [
+        {
+          "name": "Teide",
+          "deviceSource": 418
+        },
+        {
+          "name": "Teidew",
+          "deviceSource": 419
+        }
+      ],
+      "designWidth": 454
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Location Save"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

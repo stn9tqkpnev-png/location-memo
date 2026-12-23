@@ -16,7 +16,7 @@ Amazfit T-Rex 2のミニアプリと、Androidアプリのセットです。
 2. Zeppアプリで開発者モードをオンにし、時計の開発者モード画面のScanでQRコードを読み取って、時計にLocation Saveを入れます。
 
 詳しい手順はブログ記事をご覧ください。
-https://workbench-note.com/
+https://workbench-note.com/blog/location-memo/
 
 ## 注意
 
